@@ -2,7 +2,7 @@
 
 Fast, keyboard-driven image annotation for macOS. Copy a screenshot, launch, mark it up, copy it back. Native AppKit, no dependencies, no accounts, fully offline.
 
-![ySkitch annotating a performance monitoring dashboard](docs/screenshot.png)
+![ySkitch annotating terminal output](docs/screenshot.png)
 
 ## Why ySkitch
 
